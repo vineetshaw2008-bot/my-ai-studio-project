@@ -1,0 +1,5 @@
+{
+  "name": "Coordination Compound Architect",
+  "description": "An interactive tool to visualize and understand the formation of coordination compounds using Gemini AI for chemical analysis.",
+  "requestFramePermissions": []
+}
